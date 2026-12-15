@@ -134,6 +134,9 @@ These MUST be followed regardless of where the full explanation lives:
 | `ggplot2-skill.md` | Grammar of graphics — geoms, scales, facets, themes, extensions |
 | `package-dev-skill.md` | R package development — devtools, usethis, testthat, roxygen2 |
 | `functional-programming-skill.md` | Functional R — purrr patterns, lambda syntax, error handling |
+| `rlang-skill.md` | Tidy evaluation — `{{ }}`, `!!`, `:=`, `enquo()`, `.data`/`.env` pronouns |
+| `performance-skill.md` | Profiling and optimization — profvis, bench, lobstr, mirai, vectorization |
+| `bayes-skill.md` | Bayesian inference — brms, rstanarm, tidybayes, posterior, MCMC diagnostics |
 | `posit-ecosystem-skill.md` | Complete Posit ecosystem reference — orgs, repos, books, developers |
 
 ### Guides (in guides/ directory, background reading)

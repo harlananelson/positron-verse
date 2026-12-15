@@ -28,6 +28,9 @@ positron-verse/
 │   ├── ggplot2-skill.md               # Grammar of graphics, themes, extensions
 │   ├── package-dev-skill.md           # devtools, roxygen2, testthat, pkgdown
 │   ├── functional-programming-skill.md # map, reduce, safely, function factories
+│   ├── rlang-skill.md                 # Tidy eval — {{ }}, !!, :=, enquo, .data/.env
+│   ├── performance-skill.md           # profvis, bench, lobstr, mirai, vectorization
+│   ├── bayes-skill.md                 # brms, rstanarm, tidybayes, posterior, MCMC diagnostics
 │   └── posit-ecosystem-skill.md       # People, orgs, repos, books, blogs
 ├── guides/                            # Reference material
 │   ├── posit-books.md                 # Free online books with URLs
