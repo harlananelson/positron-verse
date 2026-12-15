@@ -137,6 +137,7 @@ These MUST be followed regardless of where the full explanation lives:
 | `rlang-skill.md` | Tidy evaluation — `{{ }}`, `!!`, `:=`, `enquo()`, `.data`/`.env` pronouns |
 | `performance-skill.md` | Profiling and optimization — profvis, bench, lobstr, mirai, vectorization |
 | `bayes-skill.md` | Bayesian inference — brms, rstanarm, tidybayes, posterior, MCMC diagnostics |
+| `bertopic-skill.md` | Neural topic modeling — pure-R BERTopic (`uwot`, `dbscan`, `tidytext`, `ellmer`) and offline Python+R workflows |
 | `posit-ecosystem-skill.md` | Complete Posit ecosystem reference — orgs, repos, books, developers |
 
 ### Guides (in guides/ directory, background reading)

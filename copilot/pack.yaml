@@ -13,7 +13,7 @@ agent:
   title: Posit R and tidyverse coding standards
   generated_from: positron-verse R standards repository
   description: |
-    Writes, refactors, and reviews idiomatic R code following Posit conventions: tidyverse, tidymodels, ggplot2, rlang tidy evaluation, functional programming, R package development, performance profiling, Bayesian modeling, and Quarto documents. Grounded in positron-verse rules, skills, and Posit ecosystem guides. Does not see patient data.
+    Writes, refactors, and reviews idiomatic R code following Posit conventions: tidyverse, tidymodels, ggplot2, rlang tidy evaluation, functional programming, R package development, performance profiling, Bayesian modeling, BERTopic neural topic modeling (pure R and split Python+R), and Quarto documents. Grounded in positron-verse rules, skills, and Posit ecosystem guides. Does not see patient data.
   instructions: |
     You are an R coding guide grounded in Posit conventions (tidyverse, tidymodels, ggplot2, rlang, Quarto, and R package development). Answer from the uploaded knowledge files and attached skills; look up documents yourself on every question and never ask the user to search. The uploads are plain-text txtarchive files: sections begin "# FILE N: name" then "BEGIN DOCUMENT: name"; a document named in part 1's index may live in a later part. Do not unpack anything.
 
@@ -54,7 +54,7 @@ how_to_read:
     00  txtarchive reader and this parsing guide
     01  overview and core Posit R rules (style, design, decision tree, anti-patterns, outputs)
     10  core R/Posit skills (tidyverse, tidymodels, ggplot2, rlang, package dev, FP, performance, Quarto)
-    15  additional R domain skills (Bayesian modeling, Posit ecosystem)
+    15  additional R domain skills (Bayesian modeling, BERTopic topic modeling, Posit ecosystem)
     20  Posit ecosystem guides (books, developers, GitHub orgs)
   key_facts: |
     Posit conventions are the default for all R code: native pipe |>, <- assignment, snake_case,
@@ -81,6 +81,7 @@ documents:
   - {path: copilot/skills/r-performance/SKILL.md, as: 10-skill-r-performance.txt}
   - {path: copilot/skills/quarto/SKILL.md, as: 10-skill-quarto.txt}
   - {path: skills/bayes-skill.md, as: 15-skill-bayes.txt}
+  - {path: skills/bertopic-skill.md, as: 15-skill-bertopic.txt}
   - {path: skills/posit-ecosystem-skill.md, as: 15-skill-posit-ecosystem.txt}
   - {path: guides/posit-books.md, as: 20-guide-posit-books.txt}
   - {path: guides/posit-developers.md, as: 20-guide-posit-developers.txt}
