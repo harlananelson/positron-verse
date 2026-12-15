@@ -138,6 +138,7 @@ These MUST be followed regardless of where the full explanation lives:
 | `performance-skill.md` | Profiling and optimization — profvis, bench, lobstr, mirai, vectorization |
 | `bayes-skill.md` | Bayesian inference — brms, rstanarm, tidybayes, posterior, MCMC diagnostics |
 | `bertopic-skill.md` | Neural topic modeling — pure-R BERTopic (`uwot`, `dbscan`, `tidytext`, `ellmer`) and offline Python+R workflows |
+| `databricks-r-skill.md` | Databricks analytics — `DBI`/`odbc`/`dbplyr`, Statement Execution API, `COPY INTO` layers, table cards, pre-join checks |
 | `posit-ecosystem-skill.md` | Complete Posit ecosystem reference — orgs, repos, books, developers |
 
 ### Guides (in guides/ directory, background reading)

@@ -32,6 +32,7 @@ positron-verse/
 │   ├── performance-skill.md           # profvis, bench, lobstr, mirai, vectorization
 │   ├── bayes-skill.md                 # brms, rstanarm, tidybayes, posterior, MCMC diagnostics
 │   ├── bertopic-skill.md              # Neural topic modeling (pure R + offline Python/R BERTopic)
+│   ├── databricks-r-skill.md          # Databricks SQL/UC/dbplyr/COPY INTO/table cards (R + Python)
 │   └── posit-ecosystem-skill.md       # People, orgs, repos, books, blogs
 ├── guides/                            # Reference material
 │   ├── posit-books.md                 # Free online books with URLs
