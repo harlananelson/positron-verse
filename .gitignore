@@ -19,3 +19,10 @@ _site/
 
 # Secrets
 .env
+
+# copilot-pack: local override and build output; built where used, never committed
+copilot/pack.local.yaml
+copilot/knowledge/
+copilot/_stage/
+copilot/pack-report.txt
+copilot/positron-verse-copilot-archive.txt

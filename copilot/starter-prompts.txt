@@ -1,0 +1,5 @@
+Refactor this base R loop into an idiomatic tidyverse pipeline using |> and purrr.
+Build a tidymodels workflow with recipes, parsnip, and mirai-parallel tune_grid().
+Write a dplyr wrapper function using rlang {{ }} embracing and := naming.
+Create a publication-ready ggplot2 figure with colorblind-safe scales and patchwork.
+Set up a Quarto .qmd analysis report with frozen execution, cross-references, and Typst PDF output.
