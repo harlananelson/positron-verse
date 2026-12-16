@@ -41,8 +41,8 @@ tools:
   - ggplot2
   - rlang
   - r-package-dev
-  - r-functional-programming
   - r-performance
+  - bertopic-r
   - quarto
 
 split:
@@ -53,8 +53,8 @@ how_to_read:
   numbering: |
     00  txtarchive reader and this parsing guide
     01  overview and core Posit R rules (style, design, decision tree, anti-patterns, outputs)
-    10  core R/Posit skills (tidyverse, tidymodels, ggplot2, rlang, package dev, FP, performance, Quarto)
-    15  additional R domain skills (Bayesian modeling, BERTopic topic modeling, Databricks analytics, Posit ecosystem)
+    10  core R/Posit skills (tidyverse, tidymodels, ggplot2, rlang, package dev, performance, BERTopic, Quarto)
+    15  additional R domain skills (functional programming, Bayesian modeling, Databricks analytics, Posit ecosystem)
     20  Posit ecosystem guides (books, developers, GitHub orgs)
   key_facts: |
     Posit conventions are the default for all R code: native pipe |>, <- assignment, snake_case,
@@ -77,11 +77,11 @@ documents:
   - {path: copilot/skills/ggplot2/SKILL.md, as: 10-skill-ggplot2.txt}
   - {path: copilot/skills/rlang/SKILL.md, as: 10-skill-rlang.txt}
   - {path: copilot/skills/r-package-dev/SKILL.md, as: 10-skill-r-package-dev.txt}
-  - {path: copilot/skills/r-functional-programming/SKILL.md, as: 10-skill-r-functional-programming.txt}
   - {path: copilot/skills/r-performance/SKILL.md, as: 10-skill-r-performance.txt}
+  - {path: copilot/skills/bertopic-r/SKILL.md, as: 10-skill-bertopic-r.txt}
   - {path: copilot/skills/quarto/SKILL.md, as: 10-skill-quarto.txt}
+  - {path: skills/functional-programming-skill.md, as: 15-skill-functional-programming.txt}
   - {path: skills/bayes-skill.md, as: 15-skill-bayes.txt}
-  - {path: skills/bertopic-skill.md, as: 15-skill-bertopic.txt}
   - {path: skills/databricks-r-skill.md, as: 15-skill-databricks-r.txt}
   - {path: skills/posit-ecosystem-skill.md, as: 15-skill-posit-ecosystem.txt}
   - {path: guides/posit-books.md, as: 20-guide-posit-books.txt}
